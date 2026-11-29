@@ -3,4 +3,4 @@
 
 - ### **Postdoctoral Researcher**
   **McGill University**, Montreal, Canada · *2025 – 2026* <br>
-  **Supervisor:** Prof. Yue Li
+  <!-- **Supervisor:** Prof. Yue Li -->
