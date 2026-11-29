@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Postdoctoral Researcher at McGill University, working with Prof. Yue Li. Prior to joining McGill, I received my PhD in Information Technology from Deakin University under the supervision of Dr. Atul Sajjanhar and Prof. Yong Xiang.
+<!-- I am a Postdoctoral Researcher at McGill University, working with Prof. Yue Li. Prior to joining McGill, I received my PhD in Information Technology from Deakin University under the supervision of Dr. Atul Sajjanhar and Prof. Yong Xiang. -->
 
 My research focuses on Distributed AI, Agentic AI, Trustworthy AI, and AI for Healthcare. In particular, I am interested in federated learning, collaborative intelligence, multi-agent systems, secure machine learning, and privacy-preserving AI. My work aims to bridge theoretical advances and real-world deployment of intelligent systems in large-scale and data-sensitive environments.
 
