@@ -96,11 +96,11 @@ I actively welcome collaborations with researchers, industry partners, healthcar
 
 {% include _topics/service.md %}
 
-# 🎙️ Invited Talks
+# <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i> Teaching {#teaching}
 <!-- - *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
 
-{% include _topics/invited_talks.md %}
+{% include _topics/teaching.md %}
 
 
 # 🎖 Honors and Awards
